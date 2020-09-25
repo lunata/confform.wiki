@@ -3,5 +3,4 @@ This wiki is the main source of documentation for **developers** working with (o
 # Quick navigation
 
 ## Setup
-★[[Getting started Confform]] ‒ how to setup web-server and tune this project for working with a Dialectal base of the the Karelian language
-.
+★[[Getting started Confform]] ‒ how to setup web-server and tune this project for working with a Dialectal base of the Karelian language.
